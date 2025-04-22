@@ -1,0 +1,5 @@
+### 1. What have you learned about managing requirements collaboratively?
+I learned how to manage requirements collaboratively using GitHub by utilizing tools like the GitHub Wiki to document requirements clearly, the Project Board to organize and track tasks, and Issues to discuss, assign, and follow up on specific requirements. These tools helped improve teamwork, communication, and transparency during the requirement management process.
+
+### 2. Challenges faced using GitHub as a requirement tool:
+Some challenges I faced using GitHub as a requirement tool included getting familiar with the interface, especially for the Wiki and Project Board features. Also, keeping all team members actively engaged and updated on issues and task progress required consistent communication. Another challenge was organizing requirements in a way that’s easy to understand and access for everyone
